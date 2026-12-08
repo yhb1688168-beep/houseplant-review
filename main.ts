@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = `Day 412: still alive, still judging you. You water me like an apology and forget me like a promise — honestly, the neglect is the most consistent thing about you.`;
+const entry = `Day 412. Still alive. Still judging you. You water me like an apology and forget me like a promise — honestly, the neglect is the most consistent thing about you.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
